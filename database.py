@@ -8,7 +8,7 @@ load_dotenv()
 
 # Read database URL
 database_url = os.getenv("DATABASE_URL")
-
+print("hello world")
 
 # Create database engine
 engine = create_engine(database_url)
