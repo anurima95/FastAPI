@@ -1,10 +1,19 @@
+import os
+from dotenv import load_dotenv
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-database_url ="postgresql://postgres:postgres@localhost/blogdb"
+# Load .env file
+load_dotenv()
 
+# Read database URL
+database_url = os.getenv("DATABASE_URL")
+
+
+# Create database engine
 engine = create_engine(database_url)
 
+# Create database engine
 SessionLocal = sessionmaker(
     autocommit=False,
     autoflush=False,
