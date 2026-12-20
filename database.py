@@ -10,6 +10,7 @@ load_dotenv()
 database_url = os.getenv("DATABASE_URL")
 print("hello world")
 print("HI")
+title = "My Blog"
 
 # Create database engine
 engine = create_engine(database_url)
